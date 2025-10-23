@@ -1,5 +1,8 @@
 Hello world! I'm Gavin and this is my CS50 final project.
 
+Note from future Gavin: I made this in grade 10 in a week, so ... hopefully that's impressive.  
+Here's a [link to an old video demo](https://www.youtube.com/watch?v=j35a_zDd6dE).
+
 For my final project, I created a messaging app on android called Chatty, using android studio and a NoSQL database called Firestore. To chat with other
 people, users must create an account, making a username and coming up with a password. My app also includes some password requirements where the password
 must be at least 6 characters long and must include at least 1 lowercase letter, 1 uppercase letter, 1 number, and 1 symbol to ensure that their password
